@@ -32,6 +32,10 @@ It must always be clear where to continue from.
 **7. Design first, then technical.**
 Mockups cover the whole experience before a stack is chosen.
 
+**8. The look comes from the inspiration board.** *(24 December 2026)*
+Desert art deco, warm and grainy, in place of the first round's cool, flat look.
+Details are in [design.md](design.md#the-look).
+
 ## Proposed, not yet confirmed
 
 - Zero-padded file names that carry the total, such as `Dune_Ch07_of_48.mp3`.
