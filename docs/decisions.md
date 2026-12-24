@@ -36,6 +36,11 @@ Mockups cover the whole experience before a stack is chosen.
 Desert art deco, warm and grainy, in place of the first round's cool, flat look.
 Details are in [design.md](design.md#the-look).
 
+**9. Mobile only, for the Samsung Galaxy Z Fold8.** *(24 December 2026)*
+No desktop app. The app is used on both of the phone's screens, so it is an Android app
+with a folded and an open layout. The regular Fold8, not the Ultra, whose cover screen
+is much narrower.
+
 ## Proposed, not yet confirmed
 
 - Zero-padded file names that carry the total, such as `Dune_Ch07_of_48.mp3`.

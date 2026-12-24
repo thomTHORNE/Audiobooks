@@ -1,7 +1,7 @@
 # Design phase
 
-Second round of mockups, 24 December 2026. The first round's screens and flows, redrawn
-in the desert art deco look of the project's inspiration board. Not agreed yet.
+Third round of mockups, 24 December 2026: the desert art deco look, redrawn for both
+screens of the Samsung Galaxy Z Fold8. Not agreed yet.
 
 **Mockups:** https://claude.ai/artifact/FiYy8jMrBJhGn6kGvtzWWo
 (private to the project owner until shared from the canvas)
@@ -40,7 +40,7 @@ them, are used.
 | Cut-out letter R | Cover initials for books without a cover |
 | Tall "04." | Our own set of numerals, used for every chapter number |
 | Four corner pieces | "You are here", the selected cover, the active menu item |
-| Mark in dark grain | Opening screen, app icon, desktop menu |
+| Mark in dark grain | Opening screen and app icon |
 | Gold rays | Studio: one ray per piece of audio, lit once every word in it is checked |
 | Wave rings | Player: the ring fills as the chapter plays, and moves while it does |
 | Rust gateway | Colors for the light screens, and slate blue for problems |
@@ -68,25 +68,48 @@ them, are used.
 **Grain and glow** go behind numbers and covers. Never behind the words in Read along,
 the lists in Studio, or Check the chapters.
 
+## The device
+
+Samsung Galaxy Z Fold8, the regular model, not the Ultra. Mobile only: no desktop app.
+
+| | Cover, folded | Main, open |
+|---|---|---|
+| Size | 5.5 inches, 1248 x 1972 px, about 10:16 | 7.6 inches, 1848 x 2448 px, about 4:3 |
+| Drawn at | 416 x 656 | 932 x 704, wider than tall |
+| Used for | Quick things with one hand | Reading, checking, comparing |
+
+The drawn sizes are estimates of what an app gets at a normal display setting. Measure
+them on the real phone before building.
+
+**Rules for two screens**
+
+- Every open screen is two halves that meet at the crease, so nothing important sits on it.
+- Opening or closing the phone keeps your chapter, sentence or passage, and the audio plays on.
+- Tabs are along the bottom when folded and down the left side when open.
+- Update page, Add a book, Make chapters, Settings and Export have no open layout of their
+  own. They open as a panel on the right half.
+
 ## Screens
 
-| Phone | Desktop | When things go wrong |
+| Folded | Open | When things go wrong |
 |---|---|---|
-| Now | Books | First run, nothing added |
-| Library: to read, current, finished | Book page with the full chapter table | Words missing on import |
-| Book page | Check the chapters after import | Fish credit runs out mid-batch |
-| Update page | Studio: progress piece by piece | A new voice on a half-made book |
-| Add a book | Voices: compare two versions | |
-| Opening screen | Settings | |
-| Start of a book part | | |
-| Player | | |
+| Now | Now, with your other books beside it | First run, nothing added |
+| Library: to read, current, finished | Library, covers beside the list | Words missing on import |
+| Book page | Book page, with chapters beside it | Fish credit runs out mid-batch |
+| Update page | Player and Read along together | A new voice on a half-made book |
+| Add a book | Check the chapters | |
+| Opening screen | Studio | |
+| Start of a book part | Fix a passage: book text beside the audio's | |
+| Player | Voices: all five passages at once | |
 | Read along, day and night | | |
+| Check the chapters | | |
 | Make chapters | | |
 | Studio | | |
 | Fix a passage | | |
-
-The phone is for tracking, listening and quick fixes. Checking an import and
-comparing voices are laid out for a bigger screen.
+| Voices: one passage at a time | | |
+| Add a voice | | |
+| Settings | | |
+| Export | | |
 
 ## How "never skip a word" shows up
 
@@ -118,7 +141,7 @@ A chapter is only "Ready" once its audio has passed.
 ## Assumptions to confirm
 
 1. One person uses it. No sharing, no accounts for others.
-2. It works on both phone and desktop.
+2. The phone is held in its usual open position, wider than tall. Upright is not drawn yet.
 3. Paper and e-books are tracked by hand. The app is not an e-book reader.
 4. Chapters are "Ready" when the checks pass, without a separate approval by ear.
 5. The working name is "Audiobooks", and the mark is a first sketch.
@@ -129,5 +152,8 @@ A chapter is only "Ready" once its audio has passed.
   invented names. The whole audio check depends on it, and it is untested.
 - Follow the spoken sentence in Read along. Fish documents word timings; not tried.
 - Read any EPUB, not one.
+- Keep a batch going when the phone is closed or the app is in the background. This may need
+  a small server, which would also keep the Fish key off the phone.
+- Measure the real app area on both screens, and test opening and closing during playback.
 - Show spending from our own count or from Fish's balance.
 - Close the gaps listed in [narration-workflow.md](narration-workflow.md#known-gaps-in-the-scripts).
