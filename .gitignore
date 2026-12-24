@@ -1,0 +1,24 @@
+# This repository is public. Never commit book text, narrated audio or secrets.
+.env
+.env.*
+!.env.example
+*.epub
+*.mobi
+*.azw3
+*.pdf
+*.mp3
+*.m4a
+*.m4b
+*.wav
+*.flac
+/books/
+/library/
+chunks/
+prototype/*.txt
+!prototype/requirements.txt
+subs.json
+
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
